@@ -1,0 +1,15 @@
+#
+\list=
+[
+{"9339" "1" "a"}
+{"7595" "1" "a"}
+{"7595" "2" "b"}
+{"9339" "2" "b"}
+]
+
+say_data ["list" list]
+
+\extract=(\row row \id\_\_ id)
+
+say_data ["sort unique" (sort_unique extract list)]
+say_data ["sort all" (sort_all extract list)]
